@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0f62b8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1e2126" media="(prefers-color-scheme: dark)" />
+  <meta name="description" content="VIZION Mobile hub: POS VIZION Mobile, BOSS VIZION Mobile and BOSS Books Mobile." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="VIZION Mobile" />
+  <title>VIZION Mobile</title>
+  <script>
+    /* Apply the device color scheme before first paint (no flash). */
+    (function () {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      var apply = function () {
+        var dark = mq.matches;
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        var metas = document.querySelectorAll('meta[name="theme-color"]');
+        for (var i = 0; i < metas.length; i++) {
+          var m = metas[i];
+          var isDark = /dark/.test(m.getAttribute('media') || '');
+          m.disabled = isDark !== dark;
+        }
+      };
+      apply();
+      if (mq.addEventListener) mq.addEventListener('change', apply);
+      else if (mq.addListener) mq.addListener(apply);
+    })();
+  </script>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="head">
+      <div class="logo" aria-hidden="true">BV</div>
+      <div class="grow">
+        <h1>VIZION <span>Mobile</span></h1>
+        <div class="sub">Carolina Data Systems</div>
+      </div>
+    </header>
+
+    <main class="body">
+      <p class="lead">Choose an app</p>
+      <nav class="menu" aria-label="Mobile apps">
+        <a class="hub-btn" href="https://posvizion-web.onrender.com/m">
+          <span class="ic ic-pos" aria-hidden="true">PV</span>
+          <span class="txt"><span class="label">POS VIZION Mobile</span><span class="hint">Point of sale</span></span>
+          <span class="chev" aria-hidden="true">&#8250;</span>
+        </a>
+        <a class="hub-btn" href="https://bossvizion-web.onrender.com/m">
+          <span class="ic ic-boss" aria-hidden="true">BV</span>
+          <span class="txt"><span class="label">BOSS VIZION Mobile</span><span class="hint">Back office</span></span>
+          <span class="chev" aria-hidden="true">&#8250;</span>
+        </a>
+        <a class="hub-btn" href="https://boss-books-demo.onrender.com/m">
+          <span class="ic ic-books" aria-hidden="true">BB</span>
+          <span class="txt"><span class="label">BOSS Books Mobile</span><span class="hint">Accounting</span></span>
+          <span class="chev" aria-hidden="true">&#8250;</span>
+        </a>
+      </nav>
+      <p class="note muted">Follows your phone's light or dark setting automatically.</p>
+    </main>
+
+    <footer class="foot">&copy; CDS Group, Inc.</footer>
+  </div>
+</body>
+</html>

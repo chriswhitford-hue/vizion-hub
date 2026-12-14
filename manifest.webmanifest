@@ -1,0 +1,17 @@
+{
+  "name": "VIZION Mobile",
+  "short_name": "VIZION Mobile",
+  "description": "Hub for POS VIZION Mobile, BOSS VIZION Mobile and BOSS Books Mobile.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef0f3",
+  "theme_color": "#0f62b8",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
