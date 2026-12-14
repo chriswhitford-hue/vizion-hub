@@ -2,14 +2,14 @@
 :root, html[data-theme="light"] {
   --page:#eef0f3; --surface:#ffffff; --surface2:#f6f7f9; --border:#e1e4e9; --border2:#cfd4dc;
   --text:#1f2430; --muted:#6b7280; --primary:#0f62b8; --primary-soft:#dbeafe;
-  --green:#1f9d55; --green-soft:#e3f6ea;
+  --green:#1f9d55; --green-soft:#e3f6ea; --amber:#b7791f; --amber-soft:#fdf3dc;
   --shadow:0 1px 2px rgba(16,24,40,.06), 0 2px 6px rgba(16,24,40,.06);
   color-scheme: light;
 }
 html[data-theme="dark"] {
   --page:#171a1f; --surface:#1e2126; --surface2:#24282f; --border:#323842; --border2:#3d4450;
   --text:#e6e8ec; --muted:#9aa3af; --primary:#2f7fd6; --primary-soft:#1d3a5c;
-  --green:#3fbf73; --green-soft:#1d3a2a;
+  --green:#3fbf73; --green-soft:#1d3a2a; --amber:#e0a93b; --amber-soft:#3d3320;
   --shadow:0 1px 2px rgba(0,0,0,.4);
   color-scheme: dark;
 }
@@ -35,10 +35,11 @@ body { font-family:"Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-ser
   color:var(--text); text-decoration:none; transition:transform .08s ease, background .15s ease; }
 .hub-btn:active { transform:scale(.985); background:var(--surface2); }
 .hub-btn:focus-visible { outline:3px solid var(--primary); outline-offset:2px; }
-.ic { width:56px; height:56px; border-radius:14px; flex:none; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:20px; color:#fff; }
-.ic-pos { background:linear-gradient(135deg,#2f7fd6,#0f62b8); }
-.ic-boss { background:linear-gradient(135deg,#f6c343,#e07b1a); }
-.ic-books { background:linear-gradient(135deg,#3fbf73,#1f7a44); }
+.ic { width:56px; height:56px; border-radius:14px; flex:none; display:flex; align-items:center; justify-content:center; }
+.ic svg { width:32px; height:32px; display:block; }
+.ic-pos { background:var(--primary-soft); color:var(--primary); }
+.ic-boss { background:var(--amber-soft); color:var(--amber); }
+.ic-books { background:var(--green-soft); color:var(--green); }
 .txt { flex:1; min-width:0; display:flex; flex-direction:column; gap:3px; }
 .label { font-size:22px; font-weight:700; line-height:1.2; }
 .hint { font-size:14px; color:var(--muted); }
